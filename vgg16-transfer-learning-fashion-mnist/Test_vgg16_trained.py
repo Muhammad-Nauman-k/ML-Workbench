@@ -3,6 +3,8 @@ from torchvision import transforms
 from PIL import Image
 import numpy as np
 
+import utils.transport
+import utils.session
 # Class names
 class_names = [
     "T-shirt/top",
